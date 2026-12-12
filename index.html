@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Esthetic Dental Studio | Odontología estética en Córdoba</title>
+<meta name="description" content="Odontología estética y ortodoncia en Córdoba. Agendá tu turno por WhatsApp en Esthetic Dental Studio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F4F1EC; --concrete:#E9E5DF; --line:#E1DCD4; --card-line:#DAD3C9;
+    --ink:#2C2E33; --ink-2:#45484F; --muted:#5E5A54; --accent:#7A5A3A; --wood:#B98E63;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:'Jost',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:var(--ink)} a:hover{color:var(--accent)}
+  img{display:block;max-width:100%}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+  .brand{font-family:'Nunito',sans-serif;font-weight:800;line-height:1.02;letter-spacing:-.2px;text-decoration:none;color:var(--ink)}
+  .eyebrow{margin:0;font-size:13px;letter-spacing:4px;text-transform:uppercase;color:var(--accent)}
+  h1,h2,h3{font-family:'Nunito',sans-serif;margin:0}
+  h1{font-weight:800;font-size:clamp(38px,5vw,60px);line-height:1.05;letter-spacing:-1px}
+  h2{font-weight:800;font-size:clamp(30px,3.4vw,42px);line-height:1.1}
+  h3{font-weight:700}
+  p{margin:0}
+  .lead{font-size:19px;line-height:1.6;color:var(--muted)}
+  .text{font-size:17px;line-height:1.65;color:var(--muted)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font-size:16px;font-weight:500;border:0;cursor:pointer;font-family:inherit;transition:background .2s}
+  .btn:hover{background:var(--ink-2);color:var(--bg)}
+  .btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+  .btn-ghost:hover{background:var(--concrete);color:var(--ink)}
+  .btn-sm{min-height:44px;padding:0 20px;font-size:15px}
+
+  /* header */
+  header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(244,241,236,.94);backdrop-filter:blur(8px);z-index:10}
+  .nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px}
+  .nav .brand{font-size:19px}
+  .nav nav{display:flex;flex-wrap:wrap;align-items:center;gap:28px;font-size:15px}
+  .nav nav a:not(.btn){text-decoration:none}
+
+  /* hero */
+  .hero{display:flex;flex-wrap:wrap;align-items:center;gap:56px;padding-top:72px;padding-bottom:88px}
+  .hero-text{flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:24px}
+  .hero-text .lead{max-width:520px}
+  .actions{display:flex;flex-wrap:wrap;gap:12px;padding-top:8px}
+  .hero-media{flex:1 1 380px;min-width:0;position:relative}
+  .hero-media img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top;border-radius:28px;background:#DDD6CC}
+  .badge{position:absolute;left:-20px;bottom:32px;background:#fff;border-radius:18px;padding:16px 20px;box-shadow:0 12px 32px rgba(44,46,51,.10);display:flex;flex-direction:column;gap:2px}
+  .badge span:first-child{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--accent)}
+  .badge span:last-child{font-family:'Nunito',sans-serif;font-weight:700;font-size:17px}
+
+  /* treatments */
+  .treat{background:var(--concrete)}
+  .section{padding-top:96px;padding-bottom:96px}
+  .section-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:48px}
+  .section-head > div{display:flex;flex-direction:column;gap:14px;max-width:560px}
+  .section-head .text{max-width:420px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+  .card{background:var(--bg);border:1px solid var(--card-line);border-radius:22px;padding:30px;display:flex;flex-direction:column;gap:14px;transition:border-color .2s}
+  .card:hover{border-color:var(--wood)}
+  .card .num{font-size:13px;letter-spacing:3px;color:var(--accent)}
+  .card h3{font-size:22px}
+  .card p{font-size:16px;line-height:1.55;color:var(--muted);flex-grow:1}
+  .card a{font-size:15px;font-weight:500;text-underline-offset:4px;padding:10px 0}
+
+  /* studio */
+  .studio{display:flex;flex-wrap:wrap;align-items:center;gap:56px}
+  .studio img{flex:1 1 460px;min-width:0;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 60%;border-radius:28px;background:#D6D3CE}
+  .studio-text{flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:20px}
+  .info{display:flex;flex-direction:column;gap:10px;padding-top:8px;font-size:16px}
+  .info strong{font-weight:500}
+
+  /* steps */
+  .steps-band{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .steps{display:flex;flex-wrap:wrap;gap:40px;padding-top:72px;padding-bottom:72px}
+  .step{flex:1 1 260px;min-width:0;display:flex;flex-direction:column;gap:10px}
+  .step .n{font-family:'Nunito',sans-serif;font-weight:800;font-size:34px;color:var(--wood)}
+  .step h3{font-size:20px}
+  .step p{font-size:16px;line-height:1.55;color:var(--muted)}
+
+  /* booking */
+  .booking{display:flex;flex-wrap:wrap;gap:56px;align-items:flex-start}
+  .booking-text{flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:18px}
+  form{flex:1 1 480px;min-width:0;background:#fff;border-radius:28px;padding:36px;display:flex;flex-direction:column;gap:20px;box-shadow:0 16px 40px rgba(44,46,51,.06)}
+  .field{display:flex;flex-direction:column;gap:8px;flex:1 1 200px;min-width:0}
+  .row{display:flex;flex-wrap:wrap;gap:16px}
+  label,.label{font-size:14px;font-weight:500}
+  input,select,textarea{font-family:inherit;font-size:16px;color:var(--ink);background:#FAF8F5;border:1px solid #D3CCC2;border-radius:12px}
+  input,select{height:50px;padding:0 14px}
+  textarea{padding:14px 16px;resize:vertical;min-height:96px}
+  input:focus,select:focus,textarea:focus{outline:2px solid var(--wood);outline-offset:1px}
+  .pills{display:flex;flex-wrap:wrap;gap:10px}
+  .pill{min-height:44px;padding:0 20px;border-radius:999px;font-family:inherit;font-size:15px;cursor:pointer;border:1px solid #D3CCC2;background:#FAF8F5;color:var(--ink)}
+  .pill[aria-pressed="true"]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+  .form-note{font-size:13px;color:#6B6760;text-align:center}
+  .error{font-size:13px;color:#A33A2B;display:none}
+
+  /* footer */
+  footer{background:var(--ink);color:var(--concrete)}
+  .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:40px;padding-top:64px;padding-bottom:40px}
+  .foot .brand{font-size:26px;color:var(--bg)}
+  .foot-col{display:flex;flex-direction:column;gap:8px;font-size:15px}
+  .foot-col .t{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#CDB79B}
+  .foot a{color:var(--bg)} .foot a:hover{color:#CDB79B}
+  .legal{border-top:1px solid var(--ink-2);padding-top:20px;padding-bottom:32px;font-size:13px;color:#B5B0A8}
+
+  /* floating whatsapp (mobile) */
+  .float{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:var(--ink);color:var(--bg);display:none;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(44,46,51,.25);z-index:20}
+
+  @media (max-width:720px){
+    .wrap{padding:0 20px}
+    .nav nav a:not(.btn){display:none}
+    .hero{padding-top:40px;padding-bottom:64px;gap:40px}
+    .badge{left:12px;bottom:12px}
+    .section{padding-top:72px;padding-bottom:72px}
+    form{padding:24px}
+    .float{display:flex}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#inicio" class="brand">Esthetic<br>Dental<br>Studio</a>
+    <nav aria-label="Principal">
+      <a href="#tratamientos">Tratamientos</a>
+      <a href="#estudio">El estudio</a>
+      <a href="#turnos">Turnos</a>
+      <a class="btn btn-sm js-wa" href="#" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg>
+        Agendar turno
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="inicio" class="wrap hero">
+    <div class="hero-text">
+      <p class="eyebrow">Odontología estética · Córdoba</p>
+      <h1>Una sonrisa natural, cuidada en cada detalle.</h1>
+      <p class="lead">Tratamientos de estética y ortodoncia en un estudio pensado para que te sientas cómodo desde el primer turno. Escribinos y coordinamos tu consulta por WhatsApp.</p>
+      <div class="actions">
+        <a class="btn" href="#turnos">Reservar mi turno</a>
+        <a class="btn btn-ghost" href="#tratamientos">Ver tratamientos</a>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="img/doctora.jpg" alt="Odontóloga de Esthetic Dental Studio en la recepción del estudio">
+      <div class="badge"><span>Turnos</span><span>Respuesta por WhatsApp</span></div>
+    </div>
+  </section>
+
+  <section id="tratamientos" class="treat">
+    <div class="wrap section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Tratamientos</p>
+          <h2>Lo que hacemos en el estudio</h2>
+        </div>
+        <p class="text">Cada tratamiento empieza con una consulta de evaluación. Elegí el que te interesa y te escribimos con disponibilidad.</p>
+      </div>
+      <div class="cards" id="cards"></div>
+    </div>
+  </section>
+
+  <section id="estudio" class="wrap section studio">
+    <img src="img/fachada.jpg" alt="Fachada de Esthetic Dental Studio">
+    <div class="studio-text">
+      <p class="eyebrow">El estudio</p>
+      <h2>Un espacio sereno, pensado para vos.</h2>
+      <p class="text">Materiales nobles, luz natural y tiempo para escucharte. Te explicamos cada paso del tratamiento antes de empezar, sin apuros.</p>
+      <div class="info">
+        <span><strong>Dirección:</strong> [DIRECCIÓN], Córdoba</span>
+        <span><strong>Horarios:</strong> [DÍAS Y HORARIOS DE ATENCIÓN]</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="steps-band">
+    <div class="wrap steps">
+      <div class="step"><span class="n">01</span><h3>Completás tus datos</h3><p>Elegís el tratamiento y el día y horario que mejor te quedan.</p></div>
+      <div class="step"><span class="n">02</span><h3>Nos escribís por WhatsApp</h3><p>El mensaje se arma solo; solo tenés que tocar enviar.</p></div>
+      <div class="step"><span class="n">03</span><h3>Confirmamos tu turno</h3><p>Te respondemos con la disponibilidad y te esperamos en el estudio.</p></div>
+    </div>
+  </section>
+
+  <section id="turnos" class="wrap section booking">
+    <div class="booking-text">
+      <p class="eyebrow">Turnos</p>
+      <h2>Agendá tu consulta en un minuto.</h2>
+      <p class="text">Completá estos datos y se abre WhatsApp con el mensaje listo. Solo tenés que enviarlo y te confirmamos día y horario.</p>
+    </div>
+    <form id="booking" novalidate>
+      <div class="field">
+        <label for="name">Nombre y apellido</label>
+        <input id="name" type="text" placeholder="Ej.: Laura Gómez" autocomplete="name" required>
+        <span class="error" id="name-error">Escribí tu nombre para que podamos agendarte.</span>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="treatment">Tratamiento</label>
+          <select id="treatment"></select>
+        </div>
+        <div class="field">
+          <label for="day">Día preferido</label>
+          <select id="day">
+            <option>Lo antes posible</option><option>Lunes</option><option>Martes</option><option>Miércoles</option><option>Jueves</option><option>Viernes</option><option>Sábado</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <span class="label" id="shift-label">Horario</span>
+        <div class="pills" role="group" aria-labelledby="shift-label">
+          <button type="button" class="pill" aria-pressed="true">Mañana</button>
+          <button type="button" class="pill" aria-pressed="false">Tarde</button>
+          <button type="button" class="pill" aria-pressed="false">Indistinto</button>
+        </div>
+      </div>
+      <div class="field">
+        <label for="note">Comentario (opcional)</label>
+        <textarea id="note" rows="3" placeholder="Contanos brevemente qué te gustaría mejorar"></textarea>
+      </div>
+      <button type="submit" class="btn" style="min-height:56px;font-size:17px">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg>
+        Enviar solicitud por WhatsApp
+      </button>
+      <p class="form-note">Te respondemos dentro del horario de atención.</p>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div class="brand">Esthetic<br>Dental<br>Studio</div>
+    <div class="foot-col">
+      <span class="t">Visitanos</span>
+      <span>[DIRECCIÓN], Córdoba</span>
+      <span>[DÍAS Y HORARIOS DE ATENCIÓN]</span>
+    </div>
+    <div class="foot-col">
+      <span class="t">Contacto</span>
+      <a class="js-wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram [@USUARIO]</a>
+    </div>
+  </div>
+  <div class="wrap legal">© <span id="year"></span> Esthetic Dental Studio · Córdoba, Argentina</div>
+</footer>
+
+<a class="float js-wa" href="#" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg>
+</a>
+
+<script>
+  /* ====== CONFIGURACIÓN ======
+     Número de WhatsApp con código de país, sin + ni espacios.
+     Córdoba: 549 + 351 + número  →  ej. 5493511234567 */
+  const WHATSAPP = '5493510000000';
+
+  const TREATMENTS = [
+    ['Ortodoncia invisible', 'Alineadores transparentes y removibles para corregir la posición de tus dientes con discreción.'],
+    ['Diseño de sonrisa', 'Planificamos forma, color y proporción para lograr una sonrisa armónica con tu rostro.'],
+    ['Carillas estéticas', 'Mejoran color, forma y pequeñas imperfecciones con un resultado natural.'],
+    ['Blanqueamiento', 'Aclarado del tono de tus dientes con control profesional en el consultorio.'],
+    ['Implantes', 'Reposición de piezas dentales para recuperar función y estética.'],
+    ['Limpieza y prevención', 'Controles periódicos para mantener tu boca sana y tus tratamientos en el tiempo.']
+  ];
+  /* =========================== */
+
+  const wa = (text) => 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(text);
+  const GREETING = 'Hola, quiero agendar un turno en Esthetic Dental Studio.';
+
+  document.querySelectorAll('.js-wa').forEach(a => a.href = wa(GREETING));
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Tarjetas de tratamientos
+  const cards = document.getElementById('cards');
+  const select = document.getElementById('treatment');
+  select.add(new Option('Consulta de evaluación'));
+  TREATMENTS.forEach(([name, desc], i) => {
+    const el = document.createElement('article');
+    el.className = 'card';
+    el.innerHTML = `<span class="num">0${i + 1}</span><h3></h3><p></p>
+      <a target="_blank" rel="noopener">Consultar por WhatsApp →</a>`;
+    el.querySelector('h3').textContent = name;
+    el.querySelector('p').textContent = desc;
+    el.querySelector('a').href = wa('Hola, quiero consultar por ' + name.toLowerCase() + ' en Esthetic Dental Studio.');
+    cards.appendChild(el);
+    select.add(new Option(name));
+  });
+
+  // Selector de horario
+  let shift = 'Mañana';
+  document.querySelectorAll('.pill').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.pill').forEach(b => b.setAttribute('aria-pressed', 'false'));
+      btn.setAttribute('aria-pressed', 'true');
+      shift = btn.textContent;
+    });
+  });
+
+  // Envío del formulario → WhatsApp
+  document.getElementById('booking').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = document.getElementById('name').value.trim();
+    const err = document.getElementById('name-error');
+    if (!name) { err.style.display = 'block'; document.getElementById('name').focus(); return; }
+    err.style.display = 'none';
+    const note = document.getElementById('note').value.trim();
+    let msg = GREETING + '\n\n' +
+      'Nombre: ' + name + '\n' +
+      'Tratamiento: ' + select.value + '\n' +
+      'Día preferido: ' + document.getElementById('day').value + '\n' +
+      'Horario: ' + shift;
+    if (note) msg += '\nComentario: ' + note;
+    window.open(wa(msg), '_blank', 'noopener');
+  });
+</script>
+</body>
+</html>
